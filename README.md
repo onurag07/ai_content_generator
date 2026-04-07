@@ -67,6 +67,22 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
+## 🧪 Testing
+
+The project uses `pytest` for unit testing. All tests are located in the `tests/` directory and use **mocks**, so you can run the full test suite without needing real API keys.
+
+To run all tests:
+```bash
+pytest tests/ -v
+```
+
+This covers:
+- Outline parsing logic and edge cases.
+- Research agent fallback mechanisms.
+- Evaluation agent JSON parsing and error handling.
+
+---
+
 ## 📂 Project Structure
 
 *   `app/agents.py`: Web research and search logic.
