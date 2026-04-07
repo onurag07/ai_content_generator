@@ -1,0 +1,17 @@
+# Core AI & chains
+langchain>=0.2.0
+langchain-google-genai
+langchain-community
+
+# Web research
+tavily-python
+
+# Frontend UI
+streamlit
+
+# Quality scoring (no API needed)
+textstat
+
+# Utilities
+python-dotenv
+pytest
